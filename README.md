@@ -27,13 +27,12 @@ and flow testing, not manufacturing.
 
 ## Evidence
 
-- [Baseline run](evidence/original_250ps): 0.25 ns reference constraint.
-- [Relaxed run](evidence/relaxed_1ns): 1.00 ns constraint and layout shown above.
-- Each run has its exact configuration, stage logs, timing and DRC reports,
-  LVS status output and generated layout/netlist files.
-- [Image manifest](evidence/oci-manifest.json) and
-  [tool versions](evidence/tool-versions.txt) identify the environment.
-- Verify file integrity with `sha256sum -c SHA256SUMS`.
+Download and extract the [validation evidence ZIP](REI_ASIC_Validation_Public.zip).
+The archive contains both runs: `evidence/original_250ps/` (0.25 ns) and
+`evidence/relaxed_1ns/` (1.00 ns). Each includes its configuration, GDS layout,
+netlist, timing and DRC reports, and logs. The image manifest and tool versions
+are under `evidence/`. To verify the contents, run
+`sha256sum -c SHA256SUMS` from the extracted folder.
 
 Runtime: OpenROAD Flow Scripts Linux amd64 image, SHA-256
 `2e958f930f8236a066c2e2460904f0ba4cc359db217653d8d7baaf1c8cff323b`.
